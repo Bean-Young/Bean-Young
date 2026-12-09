@@ -62,11 +62,11 @@ def header(t):
     return im
 
 frames = [header(i/64) for i in range(64)]
-frames[0].save(ASSETS/'header-still.png', optimize=True)
+frames[0].save(ASSETS/'header-biomedical-still.png', optimize=True)
 # One common palette avoids flicker between GIF frames.
 palette = frames[0].quantize(colors=128)
 frames = [im.quantize(palette=palette, dither=Image.Dither.NONE) for im in frames]
-frames[0].save(ASSETS/'header.gif', save_all=True, append_images=frames[1:], duration=85, loop=0, optimize=True, disposal=1)
+frames[0].save(ASSETS/'header-biomedical.gif', save_all=True, append_images=frames[1:], duration=85, loop=0, optimize=True, disposal=1)
 
 ICONS = {
  'website':'<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c-5 5-5 11 0 16 5-5 5-11 0-16Z"/>',

@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.png">
-  <img src="./assets/header.gif" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging." width="100%">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-biomedical-still.png">
+  <img src="./assets/header-biomedical.gif" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging." width="100%">
 </picture>
 
 <p align="center">
