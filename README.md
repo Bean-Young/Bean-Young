@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-still.png">
-  <img src="./assets/header.gif" alt="Yuezhe Yang — YoungBean. Medical AI, multimodal learning, and 3D imaging." width="100%">
+  <img src="./assets/header.gif" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging." width="100%">
 </picture>
 
 <p align="center">
@@ -11,61 +11,62 @@
 
 ## Hey, I'm Yuezhe 👋
 
-I work on **AI for medicine** — from medical vision-language models to 3D imaging and trustworthy clinical learning. Here you'll find the code, datasets, and experiments behind my research.
+I work on **AI for biomedicine** — from medical vision-language models to 3D imaging and trustworthy clinical learning. Here you'll find the papers, code, and datasets behind my research.
 
 🎓 B.Eng. in Artificial Intelligence, **Anhui University**  
 🔬 Research experience at **SJTU · University of Alberta · Anhui University**  
-🤝 Open to research collaborations in **medical AI**.
+🤝 Open to research collaborations in **biomedical AI**.
 
-<p>
-  <img src="./assets/medical-vlms.svg" alt="Medical vision-language models" height="32">
-  <img src="./assets/3d-imaging.svg" alt="3D reconstruction and imaging" height="32">
-  <img src="./assets/trustworthy-ai.svg" alt="Trustworthy AI" height="32">
-</p>
+## Research & publications 🧪
 
-## Research, with code 🧪
+Explore the connections in my **[research map ↗](https://bean-young.github.io/paper-graph/)**.
 
-**Medical language meets vision**
+### 🌐 General AI
 
-- 🛡️ **[M³-DETECT](https://github.com/Bean-Young/M3-DETECT)** · **`AAAI AISI 2027`**  
-  Black-box auditing of benchmark contamination in medical multimodal large language models. [Project ↗](https://bean-young.github.io/m3-detect/)
-- 🔎 **[EasyLens](https://github.com/Bean-Young/EasyLens)** · **`NeurIPS 2026`**  
-  A training-free plug-in that amplifies subtle lesion representations in medical VLMs. [Project ↗](https://bean-young.github.io/easylens/)
+- **DARD: Zero-Shot Degradation-Aware Retinex-Guided Diffusion for Low-Light Image Enhancement**  
+  **`TCSVT`** · [Paper](https://ieeexplore.ieee.org/abstract/document/11701592) · [Project](https://bean-young.github.io/dard/)
+- **Conductor: Dynamically orchestrating pipeline parallelism with multi-granularity control**  
+  **`FGCS`** · [Paper](https://doi.org/10.1016/j.future.2026.108762) · [Code](https://github.com/Bean-Young/Conductor) · [Project](https://bean-young.github.io/conductor/)
 
-**Images, geometry & clinical data**
+### 🧬 Biomedical AI
 
-- 🫧 **[UltraGS](https://github.com/Bean-Young/UltraGS)** · **`ICME 2026`**  
-  Real-time, physically decoupled Gaussian splatting for ultrasound novel view synthesis. [Project ↗](https://bean-young.github.io/ultrags/)
-- 🩻 **[AHU-Database](https://github.com/Bean-Young/AHU-Database)** · **`Scientific Data`**  
-  An annotated heterogeneous ultrasound database for medical imaging research. [Project ↗](https://bean-young.github.io/ahudataset/)
-- 🧬 **[EM-Net](https://github.com/Bean-Young/EM-Net)** · **`ESWA`**  
-  Effective, morphology-aware learning for skin lesion segmentation. [Project ↗](https://bean-young.github.io/emnet/)
+#### 🧊 3D Reconstruction
 
-**Making learning run better**
+- **UltraGS: Real-Time Physically-Decoupled Gaussian Splatting for Ultrasound Novel View Synthesis**  
+  **`ICME 2026`** · [Paper](https://ieeexplore.ieee.org/abstract/document/11792005) · [Code](https://github.com/Bean-Young/UltraGS) · [Project](https://bean-young.github.io/ultrags/)
 
-- 🎛️ **[Conductor](https://github.com/Bean-Young/Conductor)** · **`FGCS`**  
-  Dynamic pipeline parallelism with multi-granularity control. [Project ↗](https://bean-young.github.io/conductor/)
+#### 🔎 Intelligent Diagnosis
 
-<p align="right"><a href="https://bean-young.github.io/#publications">Explore all publications →</a></p>
+- **An annotated heterogeneous ultrasound database**  
+  **`Scientific Data`** · [Paper](https://www.nature.com/articles/s41597-025-04464-4) · [Code](https://github.com/Bean-Young/AHU-Database) · [Project](https://bean-young.github.io/ahudataset/)
+- **EM-Net: Effective and morphology-aware network for skin lesion segmentation**  
+  **`ESWA`** · [Paper](https://www.sciencedirect.com/science/article/abs/pii/S0957417425012904) · [Code](https://github.com/Bean-Young/EM-Net) · [Project](https://bean-young.github.io/emnet/)
+- **EasyLens: A Training-Free Plug-and-Play Subtle-Lesion Representation Amplifier for Medical Vision-Language Models**  
+  **`NeurIPS 2026`** · [Paper](https://openreview.net/forum?id=a6hNtJbbEt) · [Code](https://github.com/Bean-Young/EasyLens) · [Project](https://bean-young.github.io/easylens/)
 
-## On the workbench 🛠️
+#### 🛡️ Trustworthy AI
 
-🕸️ **[HyperWalker](https://github.com/Bean-Young/HyperWalker)** — Dynamic hypergraphs for multi-hop clinical modeling with EHR and X-ray evidence. *Preprint.*
+- **M³-DETECT: Black-Box Auditing of Benchmark Contamination in Medical Multimodal Large Language Models**  
+  **`AAAI AISI 2027`** · [Code](https://github.com/Bean-Young/M3-DETECT) · [Project](https://bean-young.github.io/m3-detect/)
+- **Federated Learning-Based Virtual Dual-Energy CT Generation from Single-Energy CT for Gout Detection**  
+  **`Digital Health`** · [Paper](https://doi.org/10.1177/20552076251375570) · [Project](https://bean-young.github.io/onegout/)
 
-📚 **[AI4Radiology](https://github.com/Bean-Young/AI4Radiology)** — A systematic review of representation paradigms for AI-based 3D radiological reconstruction. *Preprint.*
+<p align="right"><a href="https://bean-young.github.io/#publications">All publications & projects →</a></p>
 
-🗃️ **[Misc-Projects](https://github.com/Bean-Young/Misc-Projects)** — Coursework, small experiments, and project archives.
+## A little GitHub energy ⚡
 
-<p>
-  <img src="./assets/python.svg" alt="Python" height="30">
-  <img src="./assets/pytorch.svg" alt="PyTorch" height="30">
-  <img src="./assets/medical-imaging.svg" alt="Medical imaging" height="30">
-  <img src="./assets/open-research.svg" alt="Open research" height="30">
-</p>
+<a href="https://github.com/Bean-Young?tab=repositories"><img src="./assets/github-stats.svg" alt="GitHub statistics: public repositories, stars and forks received on original repositories, and followers. Refreshed daily." width="100%"></a>
+
+<a href="https://github.com/Bean-Young?tab=overview"><img src="./assets/contribution-stats.svg" alt="Contribution statistics for the last year: contributions, active days, and longest streak. Refreshed daily." width="100%"></a>
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions-still.svg">
+  <img src="./assets/contributions.svg" alt="A small comet follows my actual GitHub contribution days. Color intensity represents contribution activity. Refreshed daily." width="100%">
+</picture>
 
 ---
 
 <p align="center">
-  <b>Have an idea at the intersection of AI and medicine?</b><br>
+  <b>Have an idea at the intersection of AI and biomedicine?</b><br>
   <a href="mailto:yangyuezhe@gmail.com">Let's talk</a> · <a href="https://bean-young.github.io/">More about my research</a>
 </p>

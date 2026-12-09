@@ -7,12 +7,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ROOT / 'assets'
 ASSETS.mkdir(exist_ok=True)
-W, H = 1200, 340
-NAVY = '#101c35'
-TEAL = '#67e8ce'
-BLUE = '#94bfff'
-CORAL = '#ffb38f'
-WHITE = '#f3f7ff'
+W, H = 1200, 300
 FONT = '/System/Library/Fonts/Supplemental/Arial.ttf'
 BOLD = '/System/Library/Fonts/Supplemental/Arial Bold.ttf'
 MONO = '/System/Library/Fonts/Menlo.ttc'
@@ -21,53 +16,48 @@ def font(size, bold=False, mono=False):
     return ImageFont.truetype(MONO if mono else BOLD if bold else FONT, size)
 
 def header(t):
-    im = Image.new('RGB', (W, H), NAVY)
+    im = Image.new('RGB', (W, H), '#fafaff')
     d = ImageDraw.Draw(im)
-    for x in range(20, W, 28):
-        for y in range(20, H, 28):
-            d.ellipse((x, y, x+2, y+2), fill='#233149')
-    d.rounded_rectangle((32, 27, W-32, H-27), radius=25, outline='#34415a', width=2)
-    d.rounded_rectangle((64, 53, 274, 85), radius=16, fill='#1b3d45')
-    d.ellipse((78, 65, 85, 72), fill=TEAL)
-    d.text((97, 60), 'HELLO, SCIENCE WORLD', fill=TEAL, font=font(14, mono=True))
-    d.text((62, 105), 'Yuezhe Yang', font=font(65, bold=True), fill=WHITE)
-    d.text((65, 187), 'aka YoungBean', font=font(23), fill=CORAL)
-    d.text((65, 245), 'MEDICAL AI  /  MULTIMODAL LEARNING  /  3D IMAGING', font=font(17, mono=True), fill='#bccce2')
-    d.line((65, 294, 558, 294), fill='#3d526b', width=2)
-    d.line((65, 294, 145, 294), fill=TEAL, width=4)
-    # A friendly research robot, orbiting evidence points, and a 3D voxel.
-    cx, cy = 958, 166
-    for r in [107, 132]:
-        d.ellipse((cx-r, cy-r*.65, cx+r, cy+r*.65), outline='#334660', width=2)
-    colors = [TEAL, BLUE, CORAL]
-    for j in range(9):
-        a = 2*math.pi*(j/9+t)
-        r = 132 if j%2 else 107
-        x, y = cx+math.cos(a)*r, cy+math.sin(a)*r*.65
-        d.ellipse((x-5, y-5, x+5, y+5), fill=colors[j%3])
-    dy = round(4*math.sin(2*math.pi*t))
-    d.rounded_rectangle((895, 124+dy, 1021, 222+dy), radius=24, fill='#e9f5ff')
-    d.rounded_rectangle((908, 141+dy, 1008, 192+dy), radius=14, fill='#223a52')
-    d.line((957, 125+dy, 957, 104+dy), fill='#d8effb', width=5)
-    d.ellipse((950, 94+dy, 965, 109+dy), fill=CORAL)
-    if .40 < t < .46:
-        d.line((930, 164+dy, 945, 164+dy), fill=TEAL, width=4)
-        d.line((972, 164+dy, 987, 164+dy), fill=TEAL, width=4)
-    else:
-        for x in [937, 979]:
-            d.rounded_rectangle((x-5, 156+dy, x+5, 172+dy), radius=5, fill=TEAL)
-    d.arc((945, 171+dy, 972, 185+dy), 10, 170, fill=TEAL, width=3)
-    d.text((931, 200+dy), 'AI', font=font(16, bold=True), fill='#254b61')
-    d.line((879, 154+dy, 893, 154+dy), fill=BLUE, width=7)
-    d.line((1023, 154+dy, 1038, 154+dy), fill=BLUE, width=7)
-    # Quiet mathematical doodles keep the motion related to the research.
-    d.line([(794, 73),(816,60),(838,73),(816,86),(794,73),(794,99),(816,112),(838,99),(838,73)], fill=BLUE, width=2)
-    d.line([(816,86),(816,112)], fill=BLUE, width=2)
-    d.text((814, 254), 'ideas', font=font(15, mono=True), fill=TEAL)
-    d.line((876, 266, 907, 266), fill='#5b7594', width=2)
-    d.text((921, 254), 'code', font=font(15, mono=True), fill=BLUE)
-    d.line((973, 266, 1004, 266), fill='#5b7594', width=2)
-    d.text((1018, 254), 'care', font=font(15, mono=True), fill=CORAL)
+    d.rounded_rectangle((1, 1, W-2, H-2), radius=28, fill='#fafaff', outline='#e5e3f4', width=2)
+    d.ellipse((820, -105, 1260, 345), fill='#efebff')
+    d.ellipse((1030, 180, 1270, 420), fill='#ffe8d8')
+    d.text((56, 35), 'HELLO, I’M', font=font(17, bold=True), fill='#7f679d')
+    d.text((51, 69), 'Yuezhe Yang', font=font(69, bold=True), fill='#34314f')
+    d.text((56, 155), 'aka YoungBean', font=font(24), fill='#b46649')
+    d.text((56, 222), 'Biomedical AI · Multimodal learning · 3D imaging', font=font(21), fill='#5c607b')
+    # Biomedical AI: cell membrane, nucleus, molecular connections, and DNA.
+    bob=round(3*math.sin(2*math.pi*t))
+    cx,cy=971,146+bob
+    d.ellipse((cx-78,cy-78,cx+78,cy+78),fill='#e3f4ef',outline='#83b4a9',width=3)
+    d.ellipse((cx-68,cy-68,cx+68,cy+68),outline='#b7d6cc',width=2)
+    nr=29+round(2*math.sin(2*math.pi*t))
+    d.ellipse((cx-nr,cy-nr,cx+nr,cy+nr),fill='#d8c9f1',outline='#9c85c0',width=2)
+    d.text((cx-12,cy-9),'AI',font=font(18,bold=True),fill='#665187')
+    nodes=[(936,99),(1003,100),(1025,153),(992,194),(928,178),(919,132)]
+    for i,(x,y) in enumerate(nodes):
+        y+=bob
+        px,py=nodes[(i+1)%len(nodes)]
+        d.line((x,y,px,py+bob),fill='#b2d2c8',width=2)
+        d.line((x,y,cx,cy),fill='#c8d6dc',width=1)
+        d.ellipse((x-6,y-5,x+6,y+5),fill='#f7cdad',outline='#cba285',width=1)
+    # A gently turning DNA double helix.
+    left=[];right=[]
+    for i in range(71):
+        y=84+i*2
+        offset=18*math.sin(i/70*math.pi*4+t*math.pi*2)
+        left.append((837+offset,y))
+        right.append((837-offset,y))
+        if i%7==0:
+            d.line((837-offset,y,837+offset,y),fill='#c7b9df',width=2)
+    d.line(left,fill='#9a80bf',width=3)
+    d.line(right,fill='#d8a17b',width=3)
+    # Additional molecular nodes give the illustration an AI / biology context.
+    molecular=[(1095,70),(1127,91),(1091,115)]
+    d.line(molecular+[molecular[0]],fill='#b29ad1',width=2)
+    for x,y in molecular:
+        d.ellipse((x-5,y-5,x+5,y+5),fill='#f5efff',outline='#a28bc1',width=2)
+    d.rounded_rectangle((1090,179,1102,213),radius=3,fill='#dca37b')
+    d.rounded_rectangle((1079,190,1113,202),radius=3,fill='#dca37b')
     return im
 
 frames = [header(i/64) for i in range(64)]
@@ -93,15 +83,9 @@ badges = [
  ('website','Website','#0e7490','#ecfeff',142),
  ('scholar','Scholar','#6d28d9','#f5f3ff',142),
  ('email','Say hello','#b45309','#fff7ed',150),
- ('medical-vlms','Medical VLMs','#0e7490','#ecfeff',192),
- ('3d-imaging','3D imaging','#6d28d9','#f5f3ff',170),
- ('trustworthy-ai','Trustworthy AI','#b45309','#fff7ed',204),
- ('python','Python','#23619d','#eff6ff',136),
- ('pytorch','PyTorch','#b74a23','#fff5f0',146),
- ('medical-imaging','Medical imaging','#0e7490','#ecfeff',226),
- ('open-research','Open research','#6d28d9','#f5f3ff',208),
+
 ]
 for key, label, fg, bg, width in badges:
     svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="42" viewBox="0 0 {width} 42"><rect x=".5" y=".5" width="{width-1}" height="41" rx="12" fill="{bg}" stroke="{fg}" stroke-opacity=".18"/><g transform="translate(12 9)" fill="none" stroke="{fg}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">{ICONS[key]}</g><text x="45" y="26" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="600" fill="{fg}">{html.escape(label)}</text></svg>'''
     (ASSETS/f'{key}.svg').write_text(svg)
-print('Generated animated header, reduced-motion still, and 10 icon badges.')
+print('Generated animated header, reduced-motion still, and 3 navigation badges.')
