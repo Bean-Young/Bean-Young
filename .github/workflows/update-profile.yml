@@ -1,0 +1,36 @@
+name: Refresh profile visuals
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 1 * * *'
+  push:
+    branches: [main]
+    paths:
+      - 'tools/update_stats.py'
+      - '.github/workflows/update-profile.yml'
+permissions:
+  contents: write
+concurrency:
+  group: profile-visuals
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Render public GitHub statistics and contribution trail
+        run: python3 tools/update_stats.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit updated artwork
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-stats.svg assets/contribution-stats.svg assets/contributions.svg assets/contributions-still.svg assets/github-data.json
+          if git diff --cached --quiet; then
+            echo "Profile statistics are already up to date."
+            exit 0
+          fi
+          git commit -m "Refresh public GitHub profile statistics"
+          git push
