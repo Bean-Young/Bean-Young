@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/header-biomedical-still.png">
-  <img src="./assets/header-biomedical.gif" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging." width="100%">
-</picture>
+<img src="./assets/header-biomedical-concept.png" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging. An abstract manifold connects biological scales, molecular structures, and learned representations." width="100%">
 
 <p align="center">
   <a href="https://bean-young.github.io/"><img src="./assets/website.svg" alt="Academic website" height="36"></a>
@@ -18,8 +15,6 @@ I work on **AI for biomedicine** — from medical vision-language models to 3D i
 🤝 Open to research collaborations in **biomedical AI**.
 
 ## Research & publications 🧪
-
-Explore the connections in my **[research map ↗](https://bean-young.github.io/paper-graph/)**.
 
 ### 🌐 General AI
 
@@ -52,21 +47,3 @@ Explore the connections in my **[research map ↗](https://bean-young.github.io/
   **`Digital Health`** · [Paper](https://doi.org/10.1177/20552076251375570) · [Project](https://bean-young.github.io/onegout/)
 
 <p align="right"><a href="https://bean-young.github.io/#publications">All publications & projects →</a></p>
-
-## A little GitHub energy ⚡
-
-<a href="https://github.com/Bean-Young?tab=repositories"><img src="./assets/github-stats.svg" alt="GitHub statistics: public repositories, stars and forks received on original repositories, and followers. Refreshed daily." width="100%"></a>
-
-<a href="https://github.com/Bean-Young?tab=overview"><img src="./assets/contribution-stats.svg" alt="Contribution statistics for the last year: contributions, active days, and longest streak. Refreshed daily." width="100%"></a>
-
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/contributions-still.svg">
-  <img src="./assets/contributions.svg" alt="A small comet follows my actual GitHub contribution days. Color intensity represents contribution activity. Refreshed daily." width="100%">
-</picture>
-
----
-
-<p align="center">
-  <b>Have an idea at the intersection of AI and biomedicine?</b><br>
-  <a href="mailto:yangyuezhe@gmail.com">Let's talk</a> · <a href="https://bean-young.github.io/">More about my research</a>
-</p>
