@@ -1,4 +1,4 @@
-<img src="./assets/header-biomedical-concept.png" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging. An abstract manifold connects biological scales, molecular structures, and learned representations." width="100%">
+<img src="./assets/header-biomedical.svg" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging. An abstract manifold connects biological scales, molecular structures, and learned representations." width="100%">
 
 <p align="center">
   <a href="https://bean-young.github.io/"><img src="./assets/website.svg" alt="Academic website" height="36"></a>
