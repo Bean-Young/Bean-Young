@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+<title id="title">Yuezhe Yang — Biomedical AI</title>
+<desc id="desc">Code-drawn schematic ultrasound sector, thoracic CT cross-section, heart anatomy and a large model processor. A scanning band is followed by region delineation. No real patient data.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2=".2"><stop stop-color="#fff"/><stop offset="1" stop-color="#f7fafd"/></linearGradient>
+ <linearGradient id="film" x2=".9" y2="1"><stop stop-color="#44566a"/><stop offset="1" stop-color="#283c50"/></linearGradient>
+ <linearGradient id="tissue" x2=".8" y2="1"><stop stop-color="#c8d1d9"/><stop offset=".52" stop-color="#9aa8b5"/><stop offset="1" stop-color="#bcc6d0"/></linearGradient>
+ <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#7abfc9" stop-opacity="0"/><stop offset="1" stop-color="#8cdae1" stop-opacity=".36"/></linearGradient>
+ <radialGradient id="wash"><stop stop-color="#e9eff7" stop-opacity=".9"/><stop offset="1" stop-color="#f5f8fc" stop-opacity="0"/></radialGradient>
+ <filter id="shadow" x="-30%" y="-25%" width="170%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="9" flood-color="#7188a0" flood-opacity=".12"/></filter>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".22" numOctaves="3" seed="7"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".09"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+ <clipPath id="axial-clip"><rect x="13" y="32" width="224" height="218" rx="5"/></clipPath>
+ <clipPath id="coronal-clip"><rect x="12" y="30" width="181" height="168" rx="4"/></clipPath>
+ <clipPath id="sag-clip"><rect x="10" y="28" width="145" height="104" rx="4"/></clipPath>
+
+ <g id="ct-chest">
+  <ellipse cx="100" cy="108" rx="91" ry="72" fill="#8b98a6" stroke="#546474" stroke-width="6"/>
+  <path d="M39 71C21 85 20 113 32 137Q48 159 76 148L85 110L78 72Q61 57 39 71Z" fill="#1c2f40" stroke="#c4cbd1" stroke-width="1"/>
+  <path d="M161 71C179 85 180 113 168 137Q152 159 124 148L115 110L122 72Q139 57 161 71Z" fill="#1c2f40" stroke="#c4cbd1" stroke-width="1"/>
+  <path d="M90 87Q101 79 114 92Q130 103 123 123Q115 143 96 143L81 125Q76 108 90 87Z" fill="#a9b1b9"/>
+  <path d="M87 78Q100 69 113 80L110 94H90Z" fill="#9eabb6"/>
+  <circle cx="100" cy="82" r="7" fill="#344757" stroke="#c3cbd2" stroke-width="2"/>
+  <circle cx="120" cy="145" r="7" fill="#b8c2cc" stroke="#62798c" stroke-width="1"/>
+  <ellipse cx="100" cy="160" rx="16" ry="12" fill="#dde0e3" stroke="#7b8a98" stroke-width="2"/>
+  <ellipse cx="100" cy="160" rx="9" ry="6" fill="#a5b0bb"/>
+  <path d="M87 165L81 176L91 180L100 173L109 180L119 176L113 165" fill="#cbd2d8"/>
+  <ellipse cx="100" cy="39" rx="8" ry="3" fill="#e4e7e9"/>
+  <g fill="#d7dde2" stroke="#7a8997" stroke-width=".7">
+   <ellipse cx="44" cy="56" rx="8" ry="3" transform="rotate(-29 44 56)"/><ellipse cx="156" cy="56" rx="8" ry="3" transform="rotate(29 156 56)"/>
+   <ellipse cx="22" cy="82" rx="3" ry="7" transform="rotate(22 22 82)"/><ellipse cx="178" cy="82" rx="3" ry="7" transform="rotate(-22 178 82)"/>
+   <ellipse cx="20" cy="117" rx="3" ry="7"/><ellipse cx="180" cy="117" rx="3" ry="7"/>
+   <ellipse cx="42" cy="151" rx="8" ry="3" transform="rotate(28 42 151)"/><ellipse cx="158" cy="151" rx="8" ry="3" transform="rotate(-28 158 151)"/>
+  </g>
+  <g fill="none" stroke="#647687" stroke-width="1.3" stroke-linecap="round">
+   <path d="M76 103L58 99L43 85M58 99L47 116L34 120M58 99L60 78M76 103L65 129L53 141M65 129L44 133M124 103L142 99L157 85M142 99L153 116L166 120M142 99L140 78M124 103L135 129L147 141M135 129L156 133"/>
+  </g>
+  <g fill="#b8c4cd"><circle cx="71" cy="105" r="3.5"/><circle cx="129" cy="105" r="3.5"/><circle cx="53" cy="122" r="2.2"/><circle cx="148" cy="120" r="2.1"/><circle cx="62" cy="86" r="2"/></g>
+ </g>
+ <clipPath id="us-sector"><path d="M100 13L13 153Q100 215 187 153Z"/></clipPath>
+ <g id="ultrasound">
+  <path d="M100 13L13 153Q100 215 187 153Z" fill="#344553" stroke="#9fadb8" stroke-width=".8"/>
+  <g clip-path="url(#us-sector)">
+   <path d="M26 137Q64 98 110 106Q145 108 176 139L190 181H13Z" fill="#788690"/>
+   <path d="M31 136Q80 99 133 116Q162 124 179 144" fill="none" stroke="#c0c6ca" stroke-width="2"/>
+   <path d="M23 158Q72 126 119 139Q152 146 178 163" fill="none" stroke="#a3adb5" stroke-width="1.2" opacity=".7"/>
+   <path d="M46 144Q82 123 107 130M91 157Q123 148 151 162" fill="none" stroke="#bdc4ca" stroke-width="1.1" opacity=".7"/>
+   <ellipse cx="107" cy="137" rx="15" ry="8" fill="#344b59" stroke="#9cabb5" stroke-width="1.2"/>
+   <path d="M27 87Q100 117 173 87M15 119Q100 151 185 119M19 151Q100 185 181 151" fill="none" stroke="#81909c" stroke-width=".5" opacity=".28"/>
+   <rect width="200" height="200" filter="url(#grain)" opacity=".22"/>
+   <path class="us-beam" d="M100 13L91 190L116 190Z" fill="#c4dde2" opacity=".13"/>
+  </g>
+ </g>
+ <g id="heart">
+  <path d="M87 61L85 31Q86 18 99 21Q111 23 110 36L109 61" fill="#b5a7c6" stroke="#8d81a0" stroke-width="1.8"/>
+  <path d="M105 51V25Q106 11 118 12Q132 14 131 29L128 51" fill="#d49891" stroke="#b37b76" stroke-width="1.8"/>
+  <path d="M131 29L139 16M126 18L129 7M115 17L112 7" stroke="#c58f8b" stroke-width="7" stroke-linecap="round"/>
+  <path d="M71 60L56 38Q50 28 58 24Q66 22 72 31L88 51" fill="#9eb9c8" stroke="#7c9aaa" stroke-width="1.8"/>
+  <path d="M73 58Q59 59 53 79Q44 99 61 126Q80 153 111 177Q127 158 139 134Q158 105 151 81Q145 57 128 52Q110 44 98 55Q85 46 73 58Z" fill="#d9a7a0" stroke="#b18482" stroke-width="1.8"/>
+  <path d="M98 55Q92 76 100 97Q110 118 111 177" fill="#c89291" stroke="#b78483" stroke-width="1.3"/>
+  <path d="M109 69Q125 49 145 63Q154 73 148 86L133 91Q123 76 109 80Z" fill="#97b8c6" stroke="#7599ab" stroke-width="1.4"/>
+  <path d="M107 68L87 86L76 111M90 83L67 86M89 85L94 111L106 129L111 156M98 116L123 105L139 101M106 129L127 135" fill="none" stroke="#a77578" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M65 70Q53 90 63 108M131 63Q145 77 140 91" fill="none" stroke="#ecc5ba" stroke-width="3" stroke-linecap="round" opacity=".7"/>
+ </g>
+ <style>
+  .us-beam{transform-origin:100px 13px;animation:beam 8s ease-in-out infinite}
+  @keyframes beam{0%,100%{transform:rotate(-23deg)}50%{transform:rotate(23deg)}}
+  .scan-band{animation:scan 8s ease-in-out infinite}
+  .contour{stroke-dasharray:120;animation:outline 8s ease-in-out infinite}
+  .region{animation:region 8s ease-in-out infinite}
+  .signal{stroke-dasharray:5 28;animation:signal 8s linear infinite}
+  .processor{animation:processor 8s ease-in-out infinite}
+  .slice-rule{animation:slice 8s ease-in-out infinite}
+  @keyframes scan{0%,6%{transform:translateY(0);opacity:0}12%{transform:translateY(0);opacity:1}58%{transform:translateY(178px);opacity:1}64%,100%{transform:translateY(178px);opacity:0}}
+  @keyframes outline{0%,45%,100%{stroke-dashoffset:120;opacity:0}49%{stroke-dashoffset:120;opacity:1}68%,88%{stroke-dashoffset:0;opacity:1}96%{stroke-dashoffset:0;opacity:0}}
+  @keyframes region{0%,56%,100%{opacity:0}68%,86%{opacity:.22}96%{opacity:0}}
+  @keyframes signal{0%,31%{opacity:0;stroke-dashoffset:0}38%,55%{opacity:1}65%,100%{opacity:0;stroke-dashoffset:-90}}
+  @keyframes processor{0%,35%,98%,100%{fill:#e6edf7;stroke:#a4b7ce}46%,61%{fill:#d2e6f1;stroke:#79a5bb}71%,86%{fill:#e2dcf2;stroke:#a193c0}}
+  @keyframes slice{0%,7%{transform:translateY(0)}58%,100%{transform:translateY(80px)}}
+  @media(prefers-reduced-motion:reduce){*{animation:none!important}.scan-band,.signal{opacity:0}.contour{stroke-dashoffset:0;opacity:1}.region{opacity:.18}}
+ </style>
+</defs>
+<rect width="1200" height="400" rx="24" fill="url(#paper)"/>
+<g font-family="Avenir Next,Arial,Helvetica,sans-serif">
+ <text x="46" y="166" font-size="84" font-weight="650" letter-spacing="-2" fill="#2b4058">Yuezhe Yang</text>
+ <text x="51" y="233" font-size="38" font-weight="500" fill="#4c9293">Biomedical AI</text>
+ <text x="51" y="292" font-size="19" fill="#788a9e">3D Reconstruction · Intelligent Diagnosis · Trustworthy AI</text>
+</g>
+<g transform="translate(630 20)">
+ <ellipse cx="277" cy="179" rx="239" ry="176" fill="url(#wash)"/>
+ <!-- Back imaging plane. -->
+ <g transform="translate(41 71) rotate(-10 102 112)" filter="url(#shadow)">
+  <rect width="205" height="225" rx="11" fill="#f7faff" stroke="#c9d6e4" stroke-width="1.2"/>
+  <text x="14" y="20" font-family="Arial,sans-serif" font-size="9" font-weight="600" letter-spacing="1.4" fill="#899db2"></text>
+  <circle cx="187" cy="16" r="2" fill="#b5c8d5"/>
+  <rect x="12" y="30" width="181" height="168" rx="4" fill="#607387"/>
+  <g clip-path="url(#coronal-clip)">
+   <g transform="translate(12 28) scale(.90 .90)"><use href="#ultrasound"/></g>
+   <g opacity=".4" stroke="#c1e5e8" stroke-width="1"><path class="slice-rule" d="M17 69H187"/></g>
+  </g>
+  <path d="M14 210H49M14 215H34" stroke="#c5d2df" stroke-width="2" stroke-linecap="round"/>
+ </g>
+ <!-- The main axial view: all anatomy consists of SVG paths. -->
+ <g transform="translate(183 30) rotate(6 125 135)" filter="url(#shadow)">
+  <rect width="250" height="274" rx="12" fill="#fff" stroke="#c1d0e1" stroke-width="1.3"/>
+  <text x="15" y="21" font-family="Arial,sans-serif" font-size="10" font-weight="600" letter-spacing="1.5" fill="#728ca7"></text>
+  <path d="M216 14H226M221 9V19" stroke="#9db6c7" stroke-width="1.1" stroke-linecap="round"/>
+  <rect x="13" y="32" width="224" height="218" rx="5" fill="url(#film)"/>
+  <g clip-path="url(#axial-clip)">
+   <g transform="translate(24 35) scale(1.02)"><use href="#ct-chest"/></g>
+   <rect x="15" y="33" width="220" height="214" filter="url(#grain)" opacity=".33"/>
+   <g class="scan-band"><rect x="13" y="32" width="224" height="26" fill="url(#scan)"/><path d="M13 58H237" stroke="#b3e9eb" stroke-width="1.2"/></g>
+   <path class="region" d="M163 112C172 108 181 115 178 125C175 133 166 136 159 130C152 125 154 116 163 112Z" fill="#e9b193"/>
+   <path class="contour" d="M163 112C172 108 181 115 178 125C175 133 166 136 159 130C152 125 154 116 163 112Z" fill="none" stroke="#efbd9f" stroke-width="1.8" stroke-linejoin="round"/>
+   <g stroke="#b8cad8" stroke-width=".7" opacity=".5"><path d="M123 35V45M123 239V248M17 140H26M225 140H234"/></g>
+  </g>
+  <path d="M16 261H58M16 266H39" stroke="#c3d0de" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="232" cy="262" r="2.5" fill="#a2c7c8"/>
+ </g>
+ <!-- A sagittal plane completes the medical context, rather than a generic graph. -->
+ <g transform="translate(315 218) rotate(-5 82 73)" filter="url(#shadow)">
+  <rect width="165" height="145" rx="9" fill="#f8fbff" stroke="#c7d5e4" stroke-width="1.2"/>
+  <text x="11" y="18" font-family="Arial,sans-serif" font-size="8" font-weight="600" letter-spacing="1" fill="#8399b1"></text>
+  <rect x="10" y="28" width="145" height="104" rx="4" fill="#edf3f8"/>
+  <g clip-path="url(#sag-clip)"><g class="heart" transform="translate(28 28) scale(.59 .59)"><use href="#heart"/></g></g>
+ </g>
+ <!-- The processor receives a signal before the region is delineated. -->
+ <path d="M395 147C440 147 431 114 455 114" fill="none" stroke="#becbdd" stroke-width="1.3"/>
+ <path class="signal" d="M395 147C440 147 431 114 455 114" fill="none" stroke="#7faebd" stroke-width="2"/>
+ <g transform="translate(449 84)">
+  <g stroke="#a9b8cc" stroke-width="2" stroke-linecap="round"><path d="M15-5V2M27-5V2M39-5V2M15 56V63M27 56V63M39 56V63M-5 15H2M-5 27H2M-5 39H2M56 15H63M56 27H63M56 39H63"/></g>
+  <rect class="processor" fill="#e6edf7" stroke="#a4b7ce" width="56" height="56" rx="10" stroke-width="1.5"/>
+  <rect x="8" y="8" width="40" height="40" rx="6" fill="#f7faff" stroke="#c4d0e1"/>
+  <text x="28" y="35" text-anchor="middle" font-family="Arial,sans-serif" font-size="19" font-weight="600" fill="#7584a8">AI</text>
+ </g>
+</g>
+</svg>

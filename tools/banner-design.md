@@ -1,13 +1,11 @@
-# Code-drawn Biomedical AI banner
+# Biomedical AI profile banner
 
-The published banner is `assets/header-biomedical.svg`.
+The approved banner is `assets/header-medical-ai.svg`. Edit that file directly; it is self-contained SVG source.
 
-Its source is `tools/generate_header.py`; regenerate it with:
+The illustration combines a schematic ultrasound sector, thoracic cross-section, organ anatomy and an AI processor. No image-type labels, people, cells or DNA are displayed. The eight-second animation coordinates sector scanning, cross-sectional scanning, processor response and region delineation. It respects `prefers-reduced-motion`.
 
-```sh
-python3 tools/generate_header.py
-```
+Original research directions are retained on one line:
 
-The header uses a projected Möbius manifold, SVG paths, gradients, molecular nodes and CSS animation. There are no embedded PNG/JPEG files, external images, fonts, JavaScript or third-party runtime dependencies. It respects `prefers-reduced-motion`.
+3D Reconstruction · Intelligent Diagnosis · Trustworthy AI
 
-Edit the projection, palette, mesh density, node coordinates, text and motion directly in the generator.
+The banner uses system fonts. There are no raster layers, external assets, JavaScript or runtime dependencies.

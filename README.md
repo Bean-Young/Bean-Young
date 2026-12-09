@@ -1,4 +1,4 @@
-<img src="./assets/header-biomedical.svg" alt="Yuezhe Yang — YoungBean. Biomedical AI, multimodal learning, and 3D imaging. An abstract manifold connects biological scales, molecular structures, and learned representations." width="100%">
+<img src="./assets/header-medical-ai.svg" alt="Yuezhe Yang — YoungBean. Biomedical AI: 3D Reconstruction, Intelligent Diagnosis, and Trustworthy AI. Animated medical imaging, organ anatomy, and AI analysis." width="100%">
 
 <p align="center">
   <a href="https://bean-young.github.io/"><img src="./assets/website.svg" alt="Academic website" height="36"></a>
@@ -8,20 +8,13 @@
 
 ## Hey, I'm Yuezhe 👋
 
-I work on **AI for biomedicine** — from medical vision-language models to 3D imaging and trustworthy clinical learning. Here you'll find the papers, code, and datasets behind my research.
+I work on **AI for biomedicine**, focusing on **3D Reconstruction**, **Intelligent Diagnosis**, and **Trustworthy AI**. Here you'll find the papers, code, and datasets behind my research.
 
 🎓 B.Eng. in Artificial Intelligence, **Anhui University**  
 🔬 Research experience at **SJTU · University of Alberta · Anhui University**  
 🤝 Open to research collaborations in **biomedical AI**.
 
 ## Research & publications 🧪
-
-### 🌐 General AI
-
-- **DARD: Zero-Shot Degradation-Aware Retinex-Guided Diffusion for Low-Light Image Enhancement**  
-  **`TCSVT`** · [Paper](https://ieeexplore.ieee.org/abstract/document/11701592) · [Project](https://bean-young.github.io/dard/)
-- **Conductor: Dynamically orchestrating pipeline parallelism with multi-granularity control**  
-  **`FGCS`** · [Paper](https://doi.org/10.1016/j.future.2026.108762) · [Code](https://github.com/Bean-Young/Conductor) · [Project](https://bean-young.github.io/conductor/)
 
 ### 🧬 Biomedical AI
 
@@ -45,5 +38,12 @@ I work on **AI for biomedicine** — from medical vision-language models to 3D i
   **`AAAI AISI 2027`** · [Code](https://github.com/Bean-Young/M3-DETECT) · [Project](https://bean-young.github.io/m3-detect/)
 - **Federated Learning-Based Virtual Dual-Energy CT Generation from Single-Energy CT for Gout Detection**  
   **`Digital Health`** · [Paper](https://doi.org/10.1177/20552076251375570) · [Project](https://bean-young.github.io/onegout/)
+
+### 🌐 General AI
+
+- **DARD: Zero-Shot Degradation-Aware Retinex-Guided Diffusion for Low-Light Image Enhancement**  
+  **`TCSVT`** · [Paper](https://ieeexplore.ieee.org/abstract/document/11701592) · [Project](https://bean-young.github.io/dard/)
+- **Conductor: Dynamically orchestrating pipeline parallelism with multi-granularity control**  
+  **`FGCS`** · [Paper](https://doi.org/10.1016/j.future.2026.108762) · [Code](https://github.com/Bean-Young/Conductor) · [Project](https://bean-young.github.io/conductor/)
 
 <p align="right"><a href="https://bean-young.github.io/#publications">All publications & projects →</a></p>
