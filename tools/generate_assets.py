@@ -38,7 +38,8 @@ def header(t):
         y+=bob
         px,py=nodes[(i+1)%len(nodes)]
         d.line((x,y,px,py+bob),fill='#b2d2c8',width=2)
-        d.line((x,y,cx,cy),fill='#c8d6dc',width=1)
+        distance=math.hypot(x-cx,y-cy)
+        d.line((x,y,cx+(x-cx)*nr/distance,cy+(y-cy)*nr/distance),fill='#c8d6dc',width=1)
         d.ellipse((x-6,y-5,x+6,y+5),fill='#f7cdad',outline='#cba285',width=1)
     # A gently turning DNA double helix.
     left=[];right=[]
